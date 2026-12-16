@@ -1,5 +1,11 @@
 #  Setup Checklist - Change Log
 
+## v1.1.2
+(2026-12-16)
+
+- fixed an issue where language would be reset without user interaction (#126, #28)
+- language will never be modified when `showLanguages` is `false`
+
 ## v1.1.1
 (2026-10-26)
 

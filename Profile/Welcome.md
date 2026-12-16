@@ -12,7 +12,7 @@ You can find [an example plist file here](../Examples/com.jamf.setup.welcome.pli
 
 key: `DEBUG`, boolean, optional, default: Setup Checklist `DEBUG` value or `false`
 
-When set to true, the system language will not be changed.
+When set to true, the system language will not be changed. `completed` will never be set to true.
 
 When this key is unset in the Welcome app domain, it will use the value of the `DEBUG` key in the domain of the main Setup Checklist app, if present.
 
@@ -183,7 +183,7 @@ Example:
 
 key: `showLanguages`, boolean, default: true
 
-When set to `false` the language chooser will not be shown in the bottom leading corner.
+When set to `false` the language chooser will not be shown in the bottom leading corner. The current language setting will never be changed.
 
 Examples: 
 
